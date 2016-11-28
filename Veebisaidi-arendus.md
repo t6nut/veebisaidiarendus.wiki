@@ -16,3 +16,9 @@ https://unottrubetsky-me.disqus.com/admin/install/platforms/wordpress/
 Tegin antud õpetuse järgi:
 http://www.inmotionhosting.com/support/edu/wordpress/wordpress-security-plugins/wp-recaptcha
 [![recaptcha.png](https://s13.postimg.org/r3lxd9eh3/recaptcha.png)](https://postimg.org/image/nwrdtmu0z/)
+
+### Saidil on HTTPS ja kasutakse muid turvalisuse norme (nt admin kataloogile on ligipääs keelatud).
+
+Õpetuse kuidas https lehele lisada:
+https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-ubuntu-16-04
+[![admin.png](https://s18.postimg.org/4ygfkaouh/admin.png)](https://postimg.org/image/v6rk9o8xx/)

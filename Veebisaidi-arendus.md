@@ -10,3 +10,8 @@ Kõigepealt tuli teha Disqus-i kasutaja ja selle kaudu ühendada oma wordpressi 
 https://unottrubetsky-me.disqus.com/admin/install/platforms/wordpress/
 
 [![disqus.png](https://s15.postimg.org/9xiw4hs8b/disqus.png)](https://postimg.org/image/u4wbwsppj/)
+
+### Saidil on kontaktivorm, soovitatavalt reCAPTCHA‘ga.
+
+Tegin antud õpetuse järgi:
+http://www.inmotionhosting.com/support/edu/wordpress/wordpress-security-plugins/wp-recaptcha

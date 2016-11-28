@@ -8,3 +8,5 @@ http://www.wpbeginner.com/beginners-guide/how-to-install-google-analytics-in-wor
 
 Kõigepealt tuli teha Disqus-i kasutaja ja selle kaudu ühendada oma wordpressi lehele ning installida plugin:
 https://unottrubetsky-me.disqus.com/admin/install/platforms/wordpress/
+
+[![disqus.png](https://s15.postimg.org/9xiw4hs8b/disqus.png)](https://postimg.org/image/u4wbwsppj/)

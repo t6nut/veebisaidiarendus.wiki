@@ -15,3 +15,4 @@ https://unottrubetsky-me.disqus.com/admin/install/platforms/wordpress/
 
 Tegin antud õpetuse järgi:
 http://www.inmotionhosting.com/support/edu/wordpress/wordpress-security-plugins/wp-recaptcha
+[![recaptcha.png](https://s13.postimg.org/r3lxd9eh3/recaptcha.png)](https://postimg.org/image/nwrdtmu0z/)

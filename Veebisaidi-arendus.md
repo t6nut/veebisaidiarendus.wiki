@@ -3,3 +3,8 @@ Selle õpetuse järgi sai tehtud:
 http://www.wpbeginner.com/beginners-guide/how-to-install-google-analytics-in-wordpress/
 
 [![ga.png](https://s22.postimg.org/5d77lbyox/image.png)](https://postimg.org/image/qa3fpzwpp/)
+
+### Saidil saab lisada kommentaare postitustele või e-poe puhul toodetele, soovitavalt DISQUS.
+
+Kõigepealt tuli teha Disqus-i kasutaja ja selle kaudu ühendada oma wordpressi lehele ning installida plugin:
+https://unottrubetsky-me.disqus.com/admin/install/platforms/wordpress/

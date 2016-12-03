@@ -27,4 +27,4 @@ https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s
 
 All in one SEO pluginaga on võimalik XML sitemapi genereerida. 
 
-![XML sitemap](https://s14.postimg.org/kch8whwbj/sitemap.png)
+![Sitemap](https://s14.postimg.org/kch8whwbj/sitemap.png)

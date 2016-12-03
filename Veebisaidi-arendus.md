@@ -33,3 +33,9 @@ Tehtud selle õpetuse järgi - https://codex.wordpress.org/Creating_a_Favicon.
 
 [![Favicon](https://s12.postimg.org/b04ac2e4d/favicon.jpg)](https://postimg.org/image/nrigiknw9/)
 
+### Saidil on varundamine väljaspool serverit
+
+Kasutati BackupGuard nimelist pluginat.
+
+[![Backup](https://s15.postimg.org/v3sphmd4r/backup.jpg)](https://postimg.org/image/5l0d4ltkn/)
+

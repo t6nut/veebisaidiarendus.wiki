@@ -26,5 +26,4 @@ https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s
 ### Saidil on saidikaart XML kujul. 
 
 All in one SEO pluginaga on võimalik XML sitemapi genereerida. 
-
-![Sitemap](https://s14.postimg.org/kch8whwbj/sitemap.png)
+![Sitemap](https://s12.postimg.org/g2m56xa1p/sitemap.jpg)

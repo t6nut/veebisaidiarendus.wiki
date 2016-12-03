@@ -31,5 +31,5 @@ All in one SEO pluginaga on võimalik XML sitemapi genereerida.
 ### Saidil on sobiv favicon.
 Tehtud selle õpetuse järgi - https://codex.wordpress.org/Creating_a_Favicon. 
 
-![Favicon](https://s12.postimg.org/b04ac2e4d/favicon.jpg)
+[![Favicon](https://s12.postimg.org/b04ac2e4d/favicon.jpg)](https://postimg.org/image/nrigiknw9/)
 

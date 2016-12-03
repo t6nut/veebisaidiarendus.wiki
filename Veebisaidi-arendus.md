@@ -27,3 +27,8 @@ https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s
 
 All in one SEO pluginaga on võimalik XML sitemapi genereerida. 
 ![Sitemap](https://s12.postimg.org/g2m56xa1p/sitemap.jpg)
+
+### Saidil on sobiv favicon.
+Tehtud selle õpetuse järgi - https://codex.wordpress.org/Creating_a_Favicon. 
+![Favicon](https://s12.postimg.org/b04ac2e4d/favicon.jpg)
+

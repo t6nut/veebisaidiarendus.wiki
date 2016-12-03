@@ -26,7 +26,7 @@ https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s
 ### Saidil on saidikaart XML kujul. 
 
 All in one SEO pluginaga on võimalik XML sitemapi genereerida. 
-![Sitemap](https://s12.postimg.org/g2m56xa1p/sitemap.jpg)
+[![Sitemap](https://s12.postimg.org/vnlfnlh31/sitemap.png](https://postimg.org/image/r1pbf8vjt/)
 
 ### Saidil on sobiv favicon.
 Tehtud selle õpetuse järgi - https://codex.wordpress.org/Creating_a_Favicon. 

@@ -57,3 +57,7 @@ Alates Wordpress 4.4 on kohanduvad pildid wordpressi sisseehitatud. https://wpta
 ### Saidi kujundus töötab hästi mobiilsel seadmel.
 
 [![mobiil](https://s15.postimg.org/5yrlghq3v/mobile.jpg)](https://postimg.org/image/6jc35ia4t/)
+
+### Saidil on üles seatud A-B testimine (nt Google Analytcs’i kaudu).
+A/B testimine Google Analyticsi kaudu:
+http://www.wpbeginner.com/wp-tutorials/how-to-ab-split-testing-in-wordpress-using-google-analytics/

@@ -39,3 +39,9 @@ Kasutati BackupGuard nimelist pluginat.
 
 [![Backup](https://s15.postimg.org/v3sphmd4r/backup.jpg)](https://postimg.org/image/5l0d4ltkn/)
 
+### Saidil on kasutusel oma Post Type nt sündmus/arvustus/vms
+
+Kasutajad saavad anda hinnanguid postitustele. Kasutati GD Rating System nimelist pluginat.
+
+[![Hinnang](https://s18.postimg.org/jvmc5qbi1/rating.jpg)](https://postimg.org/image/98sj0b3cl/)
+

@@ -51,3 +51,6 @@ Alates Wordpress 4.4 on kohanduvad pildid wordpressi sisseehitatud. https://wpta
 
 [![kohanduvad pildid](https://s14.postimg.org/8b520etht/responsive_images.jpg)](https://postimg.org/image/6jc35ia4t/)
 
+### Saidi kujundus töötab hästi mobiilsel seadmel.
+
+[![mobiil](https://s15.postimg.org/5yrlghq3v/mobile.jpg)](https://postimg.org/image/6jc35ia4t/)

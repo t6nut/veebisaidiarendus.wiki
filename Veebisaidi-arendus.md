@@ -45,3 +45,9 @@ Kasutajad saavad anda hinnanguid postitustele. Kasutati GD Rating System nimelis
 
 [![Hinnang](https://s18.postimg.org/jvmc5qbi1/rating.jpg)](https://postimg.org/image/98sj0b3cl/)
 
+### Saidil on kasutusel kohanduvad pildid
+
+Alates Wordpress 4.4 on kohanduvad pildid wordpressi sisseehitatud. https://wptavern.com/wordpress-4-4-clifford-featuring-responsive-images-twenty-sixteen-and-more
+
+[![kohanduvad pildid](https://s14.postimg.org/8b520etht/responsive_images.jpg)](https://postimg.org/image/6jc35ia4t/)
+

@@ -64,6 +64,8 @@ A/B testimine Google Analyticsi kaudu:
 http://www.wpbeginner.com/wp-tutorials/how-to-ab-split-testing-in-wordpress-using-google-analytics/
 
 ### Saidil on näidissisu piisavas mahus, et paistab korralik leht ja ei ole liigseid komponente, mida ei kasutata.
+Lõin mõned sisuga lehed:
+[![Capture.png](https://s16.postimg.org/q38lxrts5/Capture.png)](https://postimg.org/image/in9cbz62p/)
 
 ### Saidil on töötav RSS viide.
 

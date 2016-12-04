@@ -62,3 +62,15 @@ Alates Wordpress 4.4 on kohanduvad pildid wordpressi sisseehitatud. https://wpta
 ### Saidil on üles seatud A-B testimine (nt Google Analytcs’i kaudu).
 A/B testimine Google Analyticsi kaudu:
 http://www.wpbeginner.com/wp-tutorials/how-to-ab-split-testing-in-wordpress-using-google-analytics/
+
+### Saidil on näidissisu piisavas mahus, et paistab korralik leht ja ei ole liigseid komponente, mida ei kasutata.
+
+### Saidil on töötav RSS viide.
+
+### Saidil on töötav otsing (nt Google Custom Search).
+
+### Saidil on erilahendusena korralikud Not Found 404 ja Site Down 500 lehed (mõtteid).
+
+### Saidil on galerii (töötab ka mobiilsel seadmel näpu pühkimisega), e-poe puhul toote juures tootepiltidele sama nõue.
+
+### Saidil on üks leht küljemenüüga alamlehtedest ja nendele saab ligi.

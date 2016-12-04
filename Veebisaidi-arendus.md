@@ -21,9 +21,10 @@ http://www.inmotionhosting.com/support/edu/wordpress/wordpress-security-plugins/
 
 Õpetuse kuidas https lehele lisada:
 https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-ubuntu-16-04
-[![admin.png](https://s18.postimg.org/4ygfkaouh/admin.png)](https://postimg.org/image/v6rk9o8xx/)
-ning kaitse admin kataloogile eraldi ligipääsu keeld:
+ning kaitse admin kataloogile:
 http://www.wpbeginner.com/wp-tutorials/how-to-password-protect-your-wordpress-admin-wp-admin-directory/
+[![admin.png](https://s18.postimg.org/4ygfkaouh/admin.png)](https://postimg.org/image/v6rk9o8xx/)
+
 
 
 ### Saidil on saidikaart XML kujul. 

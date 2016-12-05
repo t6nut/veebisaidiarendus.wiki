@@ -73,6 +73,9 @@ https://www.powr.io/tutorials/how-to-add-rss-feed-plugin-to-your-wordpress-site
 [![rss.png](https://s16.postimg.org/lqdp2k7p1/rss.png)](https://postimg.org/image/tj4cujdo1/)
 
 ### Saidil on töötav otsing (nt Google Custom Search).
+Lisatud plugin:
+https://wordpress.org/plugins/google-custom-search/installation/
+[![search.png](https://s12.postimg.org/oxm7dqaa5/search.png)](https://postimg.org/image/r26ketbwp/)
 
 ### Saidil on erilahendusena korralikud Not Found 404 ja Site Down 500 lehed (mõtteid).
 

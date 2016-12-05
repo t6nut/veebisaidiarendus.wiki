@@ -68,6 +68,9 @@ Lõin mõned sisuga lehed:
 [![Capture.png](https://s16.postimg.org/q38lxrts5/Capture.png)](https://postimg.org/image/in9cbz62p/)
 
 ### Saidil on töötav RSS viide.
+Õpetus:
+https://www.powr.io/tutorials/how-to-add-rss-feed-plugin-to-your-wordpress-site
+[![rss.png](https://s16.postimg.org/lqdp2k7p1/rss.png)](https://postimg.org/image/tj4cujdo1/)
 
 ### Saidil on töötav otsing (nt Google Custom Search).
 

@@ -79,3 +79,5 @@ https://www.powr.io/tutorials/how-to-add-rss-feed-plugin-to-your-wordpress-site
 ### Saidil on galerii (töötab ka mobiilsel seadmel näpu pühkimisega), e-poe puhul toote juures tootepiltidele sama nõue.
 
 ### Saidil on üks leht küljemenüüga alamlehtedest ja nendele saab ligi.
+plugin ja 
+[![posts.png](https://s11.postimg.org/bx6g9vdab/posts.png)](https://postimg.org/image/upibdg9of/)

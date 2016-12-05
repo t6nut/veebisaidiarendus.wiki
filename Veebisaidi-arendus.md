@@ -80,6 +80,9 @@ https://wordpress.org/plugins/google-custom-search/installation/
 ### Saidil on erilahendusena korralikud Not Found 404 ja Site Down 500 lehed (mõtteid).
 
 ### Saidil on galerii (töötab ka mobiilsel seadmel näpu pühkimisega), e-poe puhul toote juures tootepiltidele sama nõue.
+Lisatud plugin ja õpetus:
+https://wordpress.org/plugins/gallery-images-ape/installation/
+[![gallery.png](https://s18.postimg.org/lc6565trt/gallery.png)](https://postimg.org/image/c4dwpgmph/)
 
 ### Saidil on üks leht küljemenüüga alamlehtedest ja nendele saab ligi.
 plugin ja õpetus:

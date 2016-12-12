@@ -28,7 +28,7 @@ http://www.wpbeginner.com/wp-tutorials/how-to-password-protect-your-wordpress-ad
 
 
 ### Saidil on saidikaart XML kujul. 
-
+https://unottrubetsky.me/sitemap.xml
 All in one SEO pluginaga on võimalik XML sitemapi genereerida. 
 [![Sitemap](https://s12.postimg.org/vnlfnlh31/sitemap.png)](https://postimg.org/image/r1pbf8vjt/)
 
